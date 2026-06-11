@@ -16,11 +16,4 @@ sudo apt-get install -y \
   clangd \
   python3 \
 
-echo "linking configuration"
-mkdir -p ~/.config
-ln -sf ~/dotfiles/nvim ~/.config/nvim
-
-echo "installing plugins"
-nvim --headless "+Lazy install" + qa 2>/dev/null
-
 echo "config ready"
